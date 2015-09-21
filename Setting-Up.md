@@ -9,6 +9,8 @@ $ nvm alias default iojs-v2
 ```
 You can test to see if these were successful by running `node --version` and `npm --version`, and seeing if they print out version numbers.
 
+After cloning the repo, run `npm install` inside of the `chron-react` directory.
+
 ## iOS Specific Instructions
 If you're going to be developing the iOS app, you will need [Xcode](https://developer.apple.com/xcode/). Most likely you should already have Xcode if you have git installed, but if you don't you can install it from the App Store.
 
