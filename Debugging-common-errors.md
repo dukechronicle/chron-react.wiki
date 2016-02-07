@@ -11,4 +11,4 @@ Most errors with building can be fixed with all or some subset of the following:
 - (**warning**: type this in correctly, and make sure it's not deleting anything else important) `rm -rf $TMPDIR/react-native-packager-*`
   - Can also be done to fix packager dependency resolution errors.
 - In Xcode, running Product -> Clean (shift-cmd-k).
-  - Can fix errors with internal errors resolving internal React functions.
+  - Can fix errors with internal errors resolving internal React functions that arise when building in Xcode.
